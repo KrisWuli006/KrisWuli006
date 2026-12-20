@@ -1,6 +1,6 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
-  <img alt="kris tan · 开源维护 · 知识图谱 SaaS / GraphRAG / Multi-Agent。主力项目 k-graph-saas（514 Stars），支持 Neo4j + Milvus 多租户图谱、1-8 跳可核验证据链与 DeepSeek Harness 原生融合插件。" src="assets/header-light.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg?v=2">
+  <img alt="kris tan · 开源维护 · 知识图谱 SaaS / GraphRAG / Multi-Agent。主力项目 k-graph-saas（514 Stars），支持 Neo4j + Milvus 多租户图谱、1-8 跳可核验证据链与 DeepSeek Harness 原生融合插件。" src="assets/header-light.svg?v=2" width="100%">
 </picture>
 
 <p align="center">
