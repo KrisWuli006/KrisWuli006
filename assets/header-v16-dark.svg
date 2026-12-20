@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="880" height="230" viewBox="0 0 880 230" role="img" aria-labelledby="t d">
 <title id="t">kris tan · AI 全栈与知识图谱工程开发者</title>
-<desc id="d">开源维护 · 知识图谱 SaaS / GraphRAG / Multi-Agent。主力项目 k-graph-saas（514 Stars，4,991 项自动化验证通过），支持 1-8 跳可核验证据链、四范式图谱检索与 DeepSeek Harness 原生插件。</desc>
+<desc id="d">开源维护 · 知识图谱 SaaS / GraphRAG / Multi-Agent。主力项目 k-graph-saas（514 Stars，v1.6 阶段交付），支持 1-8 跳可核验证据链、多租户并发压测与标准 MCP 工具生态。</desc>
 <style>.sans{font-family:'PingFang SC','Microsoft YaHei','Noto Sans SC','Segoe UI',sans-serif}.mono{font-family:'Cascadia Code','JetBrains Mono',Consolas,'SFMono-Regular',monospace}</style>
 <defs>
   <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0D1117"/><stop offset="1" stop-color="#111A27"/></linearGradient>
@@ -24,7 +24,7 @@
 <text x="34" y="108" class="mono" font-size="44" font-weight="700" letter-spacing="-1.0" fill="#E6EDF3">kris tan</text>
 <text x="34" y="140" class="sans" font-size="18" font-weight="600" fill="#38BDF8">AI 全栈与知识图谱工程开发者</text>
 <text x="34" y="172" class="sans" font-size="13.5" fill="#8D96A0">k-graph-saas · Neo4j + Milvus 多租户图谱与沙盒智能体</text>
-<text x="34" y="195" class="sans" font-size="13.5" fill="#8D96A0">dsh-plugin · 13 Host 工具 + GraphRAG 双层检索 + 3D 大屏</text>
+<text x="34" y="195" class="sans" font-size="13.5" fill="#8D96A0">dsh-plugin &amp; MCP · 13 工具直连 Agno / OpenClaw / Claude Code</text>
 
 <!-- Right Technical Graph Evidence Panel -->
 <rect x="492" y="20" width="364" height="190" rx="10" fill="#161B22" stroke="#30363D"/>
@@ -33,17 +33,13 @@
 <circle cx="779" cy="36" r="3" fill="#3FB950"/>
 <text x="787" y="40.5" class="sans" font-size="11.5" font-weight="600" fill="#3FB950">离线复算</text>
 
-<!-- Subtle blueprint borders inside chart area -->
 <line x1="508" y1="55" x2="840" y2="55" stroke="#21303F" stroke-width="0.9"/>
 <line x1="508" y1="178" x2="840" y2="178" stroke="#21303F" stroke-width="0.9"/>
 
-<!-- Row 1: Verified 3-Hop Evidence Chain -->
-<!-- Hop labels above arrows -->
 <text x="584" y="71" text-anchor="middle" class="mono" font-size="8.8" font-weight="600" fill="#60A5FA">01#L4</text>
 <text x="672" y="71" text-anchor="middle" class="mono" font-size="8.8" font-weight="600" fill="#60A5FA">02#L3</text>
 <text x="760" y="71" text-anchor="middle" class="mono" font-size="8.8" font-weight="600" fill="#F0B429">03#L3</text>
 
-<!-- Nodes Row 1: 4 nodes width 64, gaps 24 -> 508..572, 596..660, 684..748, 772..840 -->
 <rect x="508" y="78" width="64" height="28" rx="7" fill="rgba(96,165,250,0.13)" stroke="rgba(96,165,250,0.50)" stroke-width="1.3"/>
 <text x="540" y="96" text-anchor="middle" class="sans" font-size="11.5" font-weight="600" fill="#E6EDF3">潮汐索引</text>
 
@@ -62,18 +58,15 @@
 <rect x="772" y="78" width="68" height="28" rx="7" fill="rgba(240,180,41,0.14)" stroke="rgba(240,180,41,0.55)" stroke-width="1.4"/>
 <text x="806" y="96" text-anchor="middle" class="sans" font-size="11.5" font-weight="700" fill="#F0B429">白鹭物流</text>
 
-<!-- Edge relation tags under arrows -->
 <text x="584" y="116" text-anchor="middle" class="mono" font-size="8.5" fill="#8D96A0">feeds</text>
 <text x="672" y="116" text-anchor="middle" class="mono" font-size="8.5" fill="#8D96A0">feeds</text>
 <text x="760" y="116" text-anchor="middle" class="mono" font-size="8.5" fill="#F0B429">client</text>
 
-<!-- Row 2 Left: 1-hop owner branch from 潮汐索引 -->
 <line x1="540" y1="106" x2="540" y2="140" stroke="#38BDF8" stroke-width="1.5" marker-end="url(#arrTeal)"/>
 <text x="546" y="131" class="mono" font-size="8.8" fill="#38BDF8">owner · 01#L3</text>
 <rect x="508" y="142" width="84" height="26" rx="7" fill="rgba(56,189,248,0.12)" stroke="rgba(56,189,248,0.42)" stroke-width="1.2"/>
 <text x="550" y="159" text-anchor="middle" class="sans" font-size="11" font-weight="600" fill="#38BDF8">检索平台组</text>
 
-<!-- Row 2 Right: Zero-hallucination refusal boundary -->
 <rect x="624" y="142" width="64" height="26" rx="7" fill="#1C2330" stroke="#3B4758" stroke-width="1.1"/>
 <text x="656" y="159" text-anchor="middle" class="sans" font-size="11" fill="#8D96A0">北湾库存</text>
 
@@ -83,6 +76,5 @@
 <rect x="760" y="142" width="80" height="26" rx="7" fill="rgba(248,81,73,0.10)" stroke="rgba(248,81,73,0.42)" stroke-width="1.1" stroke-dasharray="3 2"/>
 <text x="800" y="159" text-anchor="middle" class="sans" font-size="11" font-weight="600" fill="#F85149">显式拒答</text>
 
-<!-- Bottom Legend -->
 <text x="508" y="198" class="sans" font-size="10.5" fill="#8D96A0">实线=3 跳原文闭环（Top-3 文本缺链）· 虚线=缺边不幻觉</text>
 </svg>
