@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="252" viewBox="0 0 880 252" role="img" aria-labelledby="t d">
+<title id="t">k-graph-saas 四层系统架构与 12 租户图谱并发压测实测分布</title>
+<desc id="d">展示文档接入、Neo4j+Milvus 存储、四范式图谱引擎与 MCP 智能体四层流水线，以及 12 租户离线并发压测实测：P50 16.40 ms、P95 52.75 ms、P99 71.23 ms、445.4 ops/s、0/180 跨租户泄漏。</desc>
+<style>.sans{font-family:'PingFang SC','Microsoft YaHei','Noto Sans SC','-apple-system','Segoe UI',sans-serif}.mono{font-family:'JetBrains Mono','Cascadia Code','SFMono-Regular',Consolas,monospace}</style>
+<defs>
+  <marker id="arrDown-light" viewBox="0 0 8 8" refX="4" refY="7" markerWidth="6" markerHeight="6" orient="auto">
+    <path d="M1.2 1 L4 7 L6.8 1 z" fill="#94A3B8"/>
+  </marker>
+</defs>
+
+<!-- Outer Left Card: Architecture -->
+<rect x=".5" y=".5" width="528" height="251" rx="14" fill="#FFFFFF" stroke="#D0D7DE"/>
+<text x="20" y="29" class="sans" font-size="13.5" font-weight="700" fill="#0F172A">k-graph-saas 端到端技术架构</text>
+<rect x="424" y="14" width="86" height="20" rx="10" fill="#EFF6FF" stroke="#93C5FD"/>
+<text x="467" y="28" text-anchor="middle" class="mono" font-size="10.5" font-weight="600" fill="#2563EB">v1.6 全栈闭环</text>
+<line x1="20" y1="43" x2="508" y2="43" stroke="#E2E8F0" stroke-width="0.9"/>
+<rect x="20" y="56" width="64" height="30" rx="7" fill="#F0FDFA" stroke="#99F6E4" stroke-width="1"/><text x="52" y="75" text-anchor="middle" class="sans" font-size="11.2" font-weight="700" fill="#0F766E">数据接入</text><rect x="94" y="56" width="124" height="30" rx="7" fill="#F8FAFC" stroke="#D0D7DE" stroke-width="1"/><text x="156.0" y="75" text-anchor="middle" class="sans" font-size="11" font-weight="500" fill="#0F172A">文档上传 / OCR</text><rect x="226" y="56" width="162" height="30" rx="7" fill="#F8FAFC" stroke="#D0D7DE" stroke-width="1"/><text x="307.0" y="75" text-anchor="middle" class="sans" font-size="11" font-weight="500" fill="#0F172A">全网 RSS · GitHub 订阅</text><rect x="396" y="56" width="112" height="30" rx="7" fill="#F8FAFC" stroke="#D0D7DE" stroke-width="1"/><text x="452.0" y="75" text-anchor="middle" class="sans" font-size="11" font-weight="500" fill="#0F172A">多租户隔离域</text><line x1="301" y1="88" x2="301" y2="98" stroke="#94A3B8" stroke-width="1.4" stroke-linecap="round"/><path d="M297.5 96 L301 101 L304.5 96" fill="none" stroke="#94A3B8" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/><rect x="20" y="104" width="64" height="30" rx="7" fill="#EFF6FF" stroke="#93C5FD" stroke-width="1"/><text x="52" y="123" text-anchor="middle" class="sans" font-size="11.2" font-weight="700" fill="#2563EB">抽取存储</text><rect x="94" y="104" width="118" height="30" rx="7" fill="#F8FAFC" stroke="#D0D7DE" stroke-width="1"/><text x="153.0" y="123" text-anchor="middle" class="sans" font-size="11" font-weight="500" fill="#0F172A">LLM 实体抽取</text><rect x="220" y="104" width="162" height="30" rx="7" fill="#F8FAFC" stroke="#D0D7DE" stroke-width="1"/><text x="301.0" y="123" text-anchor="middle" class="sans" font-size="11" font-weight="500" fill="#0F172A">Neo4j 图谱 + Milvus 向量</text><rect x="390" y="104" width="118" height="30" rx="7" fill="#F8FAFC" stroke="#D0D7DE" stroke-width="1"/><text x="449.0" y="123" text-anchor="middle" class="sans" font-size="11" font-weight="500" fill="#0F172A">PostgreSQL / MinIO</text><line x1="301" y1="136" x2="301" y2="146" stroke="#94A3B8" stroke-width="1.4" stroke-linecap="round"/><path d="M297.5 144 L301 149 L304.5 144" fill="none" stroke="#94A3B8" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/><rect x="20" y="152" width="64" height="30" rx="7" fill="#F5F3FF" stroke="#DDD6FE" stroke-width="1"/><text x="52" y="171" text-anchor="middle" class="sans" font-size="11.2" font-weight="700" fill="#7C3AED">图谱引擎</text><rect x="94" y="152" width="126" height="30" rx="7" fill="#F8FAFC" stroke="#D0D7DE" stroke-width="1"/><text x="157.0" y="171" text-anchor="middle" class="sans" font-size="11" font-weight="500" fill="#0F172A">GraphRAG 社区洞察</text><rect x="228" y="152" width="126" height="30" rx="7" fill="#F8FAFC" stroke="#D0D7DE" stroke-width="1"/><text x="291.0" y="171" text-anchor="middle" class="sans" font-size="11" font-weight="500" fill="#0F172A">LightRAG 双层 RRF</text><rect x="362" y="152" width="146" height="30" rx="7" fill="#F8FAFC" stroke="#D0D7DE" stroke-width="1"/><text x="435.0" y="171" text-anchor="middle" class="sans" font-size="11" font-weight="500" fill="#0F172A">Graphiti 冲突 · 1-8 跳</text><line x1="301" y1="184" x2="301" y2="194" stroke="#94A3B8" stroke-width="1.4" stroke-linecap="round"/><path d="M297.5 192 L301 197 L304.5 192" fill="none" stroke="#94A3B8" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/><rect x="20" y="200" width="64" height="30" rx="7" fill="#FEF3C7" stroke="#FCD34D" stroke-width="1"/><text x="52" y="219" text-anchor="middle" class="sans" font-size="11.2" font-weight="700" fill="#B45309">智能体层</text><rect x="94" y="200" width="104" height="30" rx="7" fill="#F8FAFC" stroke="#D0D7DE" stroke-width="1"/><text x="146.0" y="219" text-anchor="middle" class="sans" font-size="11" font-weight="500" fill="#0F172A">3D 演化大屏</text><rect x="206" y="200" width="154" height="30" rx="7" fill="#F8FAFC" stroke="#D0D7DE" stroke-width="1"/><text x="283.0" y="219" text-anchor="middle" class="sans" font-size="11" font-weight="500" fill="#0F172A">DeepSeek Harness BFF</text><rect x="368" y="200" width="140" height="30" rx="7" fill="#F8FAFC" stroke="#D0D7DE" stroke-width="1"/><text x="438.0" y="219" text-anchor="middle" class="sans" font-size="11" font-weight="500" fill="#0F172A">标准 MCP · 13 工具</text>
+
+<!-- Outer Right Card: Real Benchmark Chart -->
+<rect x="542.5" y=".5" width="337" height="251" rx="14" fill="#FFFFFF" stroke="#D0D7DE"/>
+<text x="562" y="29" class="sans" font-size="13.5" font-weight="700" fill="#0F172A">12 租户并发延迟实测</text>
+<rect x="772" y="14" width="88" height="20" rx="10" fill="#DCFCE7" stroke="#86EFAC"/>
+<circle cx="783" cy="24" r="2.8" fill="#15803D"/>
+<text x="791" y="28" class="mono" font-size="10.5" font-weight="700" fill="#15803D">180/180 OK</text>
+<line x1="562" y1="43" x2="860" y2="43" stroke="#E2E8F0" stroke-width="0.9"/>
+
+<text x="562" y="79" class="mono" font-size="11.5" font-weight="700" fill="#57606A">P50</text><rect x="594" y="68" width="192" height="14" rx="7" fill="#E2E8F0"/><rect x="594" y="68" width="39.4" height="14" rx="7" fill="#15803D"/><text x="860" y="79" text-anchor="end" class="mono" font-size="11.5" font-weight="700" fill="#0F172A">16.40 ms</text><text x="562" y="111" class="mono" font-size="11.5" font-weight="700" fill="#57606A">P95</text><rect x="594" y="100" width="192" height="14" rx="7" fill="#E2E8F0"/><rect x="594" y="100" width="126.6" height="14" rx="7" fill="#2563EB"/><text x="860" y="111" text-anchor="end" class="mono" font-size="11.5" font-weight="700" fill="#0F172A">52.75 ms</text><text x="562" y="143" class="mono" font-size="11.5" font-weight="700" fill="#57606A">P99</text><rect x="594" y="132" width="192" height="14" rx="7" fill="#E2E8F0"/><rect x="594" y="132" width="171.0" height="14" rx="7" fill="#D97706"/><text x="860" y="143" text-anchor="end" class="mono" font-size="11.5" font-weight="700" fill="#0F172A">71.23 ms</text>
+
+<!-- Scale Axis -->
+<line x1="594" y1="164" x2="786" y2="164" stroke="#E2E8F0" stroke-width="1"/>
+<text x="594" y="176" class="mono" font-size="9.5" fill="#8C959F">0ms</text>
+<text x="690.0" y="176" text-anchor="middle" class="mono" font-size="9.5" fill="#8C959F">40ms</text>
+<text x="786" y="176" text-anchor="end" class="mono" font-size="9.5" fill="#8C959F">80ms</text>
+
+<!-- Bottom Highlight Stat Boxes -->
+<rect x="562" y="186" width="142" height="48" rx="9" fill="#F8FAFC" stroke="#E2E8F0"/>
+<text x="574" y="203" class="sans" font-size="10.5" fill="#57606A">并发吞吐（QPS）</text>
+<text x="574" y="224" class="mono" font-size="16" font-weight="700" fill="#2563EB">445.4 ops/s</text>
+
+<rect x="716" y="186" width="144" height="48" rx="9" fill="#F8FAFC" stroke="#E2E8F0"/>
+<text x="728" y="203" class="sans" font-size="10.5" fill="#57606A">跨租户 ID/名称泄漏</text>
+<text x="728" y="224" class="mono" font-size="16" font-weight="700" fill="#15803D">0 / 180</text>
+</svg>

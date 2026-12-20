@@ -1,0 +1,122 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="248" viewBox="0 0 880 248" role="img" aria-labelledby="t d">
+<title id="t">kris tan · AI 全栈与知识图谱工程开发者</title>
+<desc id="d">开源维护 · 知识图谱 SaaS / GraphRAG / Multi-Agent。主力项目 k-graph-saas（515 Stars，v1.6 阶段交付），支持 1-8 跳可核验证据链、多租户并发压测与标准 MCP 工具生态。</desc>
+<style>.sans{font-family:'PingFang SC','Microsoft YaHei','Noto Sans SC','-apple-system','Segoe UI',sans-serif}.mono{font-family:'JetBrains Mono','Cascadia Code','SFMono-Regular',Consolas,monospace}</style>
+<defs>
+  <linearGradient id="bg-light" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#FFFFFF"/>
+    <stop offset="0.55" stop-color="#F4F8FB"/>
+    <stop offset="1" stop-color="#EEF5FA"/>
+  </linearGradient>
+  <linearGradient id="bar-light" x1="0" x2="1">
+    <stop offset="0" stop-color="#0F766E"/>
+    <stop offset="0.52" stop-color="#2563EB"/>
+    <stop offset="1" stop-color="#D97706"/>
+  </linearGradient>
+  <radialGradient id="glow-light" cx="0.16" cy="0.22" r="0.55">
+    <stop offset="0" stop-color="#2563EB" stop-opacity="0.10"/>
+    <stop offset="1" stop-color="#2563EB" stop-opacity="0"/>
+  </radialGradient>
+  <pattern id="dots-light" width="20" height="20" patternUnits="userSpaceOnUse">
+    <circle cx="2" cy="2" r="1" fill="#CBD5E1" opacity="0.45"/>
+  </pattern>
+  <clipPath id="clip-light"><rect width="880" height="248" rx="16"/></clipPath>
+  <filter id="sh-light" x="-5%" y="-5%" width="110%" height="118%">
+    <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#0F172A" flood-opacity="0.06"/>
+  </filter>
+  <marker id="arrBlue-light" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6" markerHeight="6" orient="auto"><path d="M1 1.2 L7 4 L1 6.8 z" fill="#2563EB"/></marker>
+  <marker id="arrAmber-light" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6" markerHeight="6" orient="auto"><path d="M1 1.2 L7 4 L1 6.8 z" fill="#B45309"/></marker>
+  <marker id="arrTeal-light" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6" markerHeight="6" orient="auto"><path d="M1 1.2 L7 4 L1 6.8 z" fill="#0F766E"/></marker>
+</defs>
+
+<g clip-path="url(#clip-light)">
+  <rect width="880" height="248" fill="url(#bg-light)"/>
+  <rect width="880" height="248" fill="url(#dots-light)"/>
+  <rect width="880" height="248" fill="url(#glow-light)"/>
+  <!-- Subtle decorative constellation lines on far left/bottom -->
+  <g stroke="#CBD5E1" stroke-width="1" opacity="0.32" fill="none">
+    <path d="M-10 210 L42 178 L112 238"/>
+    <circle cx="42" cy="178" r="2.5" fill="#CBD5E1"/>
+  </g>
+  <rect width="880" height="4" fill="url(#bar-light)"/>
+</g>
+<rect x=".5" y=".5" width="879" height="247" rx="16" fill="none" stroke="#D0D7DE"/>
+
+<!-- Left Hero Column -->
+<rect x="34" y="26" width="370" height="26" rx="13" fill="#DCFCE7" stroke="#86EFAC"/>
+<circle cx="49" cy="39" r="6" fill="rgba(21,128,61,0.16)"/>
+<circle cx="49" cy="39" r="3.5" fill="#15803D"/>
+<text x="61" y="43.5" class="sans" font-size="12" font-weight="600" fill="#15803D">开源维护 · 知识图谱 SaaS / GraphRAG / Multi-Agent</text>
+
+<text x="34" y="106" class="mono" font-size="45" font-weight="700" letter-spacing="-1.2" fill="#0F172A">kris tan</text>
+<rect x="252" y="79" width="110" height="24" rx="12" fill="#F1F5F9" stroke="#CBD5E1"/>
+<text x="307" y="95" text-anchor="middle" class="mono" font-size="11.5" font-weight="600" fill="#57606A">@KrisWuli006</text>
+
+<text x="34" y="138" class="sans" font-size="18.5" font-weight="700" fill="#0F766E">AI 全栈与知识图谱工程开发者</text>
+<rect x="34" y="149" width="44" height="3" rx="1.5" fill="url(#bar-light)"/>
+
+<text x="34" y="176" class="sans" font-size="13.5" fill="#57606A">聚焦多租户图谱、1–8 跳可核验证据链与零幻觉智能体底座</text>
+
+<rect x="34" y="196" width="104" height="24" rx="12" fill="#EFF6FF" stroke="#93C5FD" stroke-width="1"/><text x="86.0" y="212" text-anchor="middle" class="mono" font-size="11" font-weight="600" fill="#2563EB">Neo4j + Milvus</text><rect x="146" y="196" width="80" height="24" rx="12" fill="#F0FDFA" stroke="#99F6E4" stroke-width="1"/><text x="186.0" y="212" text-anchor="middle" class="mono" font-size="11" font-weight="600" fill="#0F766E">GraphRAG</text><rect x="234" y="196" width="90" height="24" rx="12" fill="#DCFCE7" stroke="#86EFAC" stroke-width="1"/><text x="279.0" y="212" text-anchor="middle" class="mono" font-size="11" font-weight="600" fill="#15803D">1-8 跳证据链</text><rect x="332" y="196" width="86" height="24" rx="12" fill="#FEF3C7" stroke="#FCD34D" stroke-width="1"/><text x="375.0" y="212" text-anchor="middle" class="mono" font-size="11" font-weight="600" fill="#B45309">DSH + MCP</text>
+
+<!-- Right Technical Graph Evidence Panel -->
+<g filter="url(#sh-light)">
+  <rect x="492" y="22" width="364" height="204" rx="12" fill="#FFFFFF" stroke="#D0D7DE"/>
+</g>
+<!-- Mini graph icon -->
+<circle cx="512" cy="40" r="2.6" fill="#2563EB"/>
+<circle cx="520" cy="35" r="2.2" fill="#0F766E"/>
+<circle cx="520" cy="45" r="2.2" fill="#B45309"/>
+<line x1="514" y1="39" x2="518" y2="36" stroke="#57606A" stroke-width="1.1"/>
+<line x1="514" y1="41" x2="518" y2="44" stroke="#57606A" stroke-width="1.1"/>
+<text x="528" y="44" class="sans" font-size="12.5" font-weight="700" fill="#0F172A">图谱多跳证据链（3 跳离线对照）</text>
+
+<rect x="768" y="29" width="72" height="20" rx="10" fill="#DCFCE7" stroke="#86EFAC"/>
+<circle cx="779" cy="39" r="3" fill="#15803D"/>
+<text x="787" y="43.5" class="sans" font-size="11" font-weight="600" fill="#15803D">离线复算</text>
+
+<line x1="508" y1="58" x2="840" y2="58" stroke="#E2E8F0" stroke-width="0.9"/>
+
+<text x="584" y="75" text-anchor="middle" class="mono" font-size="8.8" font-weight="600" fill="#2563EB">01#L4</text>
+<text x="672" y="75" text-anchor="middle" class="mono" font-size="8.8" font-weight="600" fill="#2563EB">02#L3</text>
+<text x="760" y="75" text-anchor="middle" class="mono" font-size="8.8" font-weight="600" fill="#B45309">03#L3</text>
+
+<rect x="508" y="82" width="64" height="30" rx="8" fill="#EFF6FF" stroke="#93C5FD" stroke-width="1.4"/>
+<text x="540" y="101" text-anchor="middle" class="sans" font-size="11.5" font-weight="600" fill="#0F172A">潮汐索引</text>
+
+<line x1="572" y1="97" x2="594" y2="97" stroke="#2563EB" stroke-width="1.8" marker-end="url(#arrBlue-light)"/>
+
+<rect x="596" y="82" width="64" height="30" rx="8" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.2"/>
+<text x="628" y="101" text-anchor="middle" class="sans" font-size="11.5" font-weight="600" fill="#0F172A">河口同步</text>
+
+<line x1="660" y1="97" x2="682" y2="97" stroke="#2563EB" stroke-width="1.8" marker-end="url(#arrBlue-light)"/>
+
+<rect x="684" y="82" width="64" height="30" rx="8" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.2"/>
+<text x="716" y="101" text-anchor="middle" class="sans" font-size="11.5" font-weight="600" fill="#0F172A">岸线看板</text>
+
+<line x1="748" y1="97" x2="770" y2="97" stroke="#B45309" stroke-width="1.9" marker-end="url(#arrAmber-light)"/>
+
+<rect x="772" y="82" width="68" height="30" rx="8" fill="#FEF3C7" stroke="#FCD34D" stroke-width="1.5"/>
+<text x="806" y="101" text-anchor="middle" class="sans" font-size="11.5" font-weight="700" fill="#B45309">白鹭物流</text>
+
+<text x="584" y="123" text-anchor="middle" class="mono" font-size="8.5" fill="#57606A">feeds</text>
+<text x="672" y="123" text-anchor="middle" class="mono" font-size="8.5" fill="#57606A">feeds</text>
+<text x="760" y="123" text-anchor="middle" class="mono" font-size="8.5" font-weight="600" fill="#B45309">client</text>
+
+<line x1="540" y1="112" x2="540" y2="147" stroke="#0F766E" stroke-width="1.6" marker-end="url(#arrTeal-light)"/>
+<text x="547" y="137" class="mono" font-size="8.8" font-weight="600" fill="#0F766E">owner · 01#L3</text>
+<rect x="508" y="149" width="84" height="28" rx="8" fill="#F0FDFA" stroke="#99F6E4" stroke-width="1.2"/>
+<text x="550" y="167" text-anchor="middle" class="sans" font-size="11" font-weight="600" fill="#0F766E">检索平台组</text>
+
+<rect x="622" y="149" width="64" height="28" rx="8" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.1"/>
+<text x="654" y="167" text-anchor="middle" class="sans" font-size="11" fill="#57606A">北湾库存</text>
+
+<line x1="686" y1="163" x2="758" y2="163" stroke="#94A3B8" stroke-width="1.4" stroke-dasharray="4 3"/>
+<text x="722" y="156" text-anchor="middle" class="sans" font-size="9.2" font-weight="600" fill="#CF222E">× 无交付边</text>
+
+<rect x="760" y="149" width="80" height="28" rx="8" fill="#FFF5F5" stroke="#FCA5A5" stroke-width="1.2" stroke-dasharray="3 2"/>
+<text x="800" y="167" text-anchor="middle" class="sans" font-size="11" font-weight="600" fill="#CF222E">显式拒答</text>
+
+<rect x="508" y="189" width="332" height="25" rx="6" fill="#F8FAFC" stroke="#E2E8F0"/>
+<text x="674" y="205.5" text-anchor="middle" class="sans" font-size="10.5" fill="#57606A">实线 = 3 跳原文闭环（Top-3 文本缺链）· 虚线 = 缺边不幻觉</text>
+</svg>
