@@ -19,6 +19,17 @@
 
 **[知识图谱 SaaS](https://github.com/KrisWuli006/k-graph-saas)** [![k-graph-saas Stars](https://img.shields.io/github/stars/KrisWuli006/k-graph-saas?style=flat&label=Stars&color=fbbf24&labelColor=253448&cacheSeconds=300)](https://github.com/KrisWuli006/k-graph-saas/stargazers) &nbsp; · &nbsp; **[亚马逊选品 Skill](https://github.com/KrisWuli006/amazon-product-research-skill)** [![amazon-product-research-skill Stars](https://img.shields.io/github/stars/KrisWuli006/amazon-product-research-skill?style=flat&label=Stars&color=fbbf24&labelColor=253448&cacheSeconds=300)](https://github.com/KrisWuli006/amazon-product-research-skill/stargazers) &nbsp; · &nbsp; **[电商主图 Skill](https://github.com/KrisWuli006/ecommerce-product-image-skill)** [![ecommerce-product-image-skill Stars](https://img.shields.io/github/stars/KrisWuli006/ecommerce-product-image-skill?style=flat&label=Stars&color=fbbf24&labelColor=253448&cacheSeconds=300)](https://github.com/KrisWuli006/ecommerce-product-image-skill/stargazers)
 
+<p align="center">
+  <a href="https://github.com/KrisWuli006/k-graph-saas"><img width="99%" src="assets/k-graph.svg" alt="知识图谱与多智能体 SaaS · k-graph-saas"></a>
+</p>
+
+### 新项目 · 电商 Skills
+
+<p align="center">
+  <a href="https://github.com/KrisWuli006/amazon-product-research-skill"><img width="49%" src="assets/research.svg" alt="亚马逊选品与竞品分析 · amazon-product-research-skill"></a>
+  <a href="https://github.com/KrisWuli006/ecommerce-product-image-skill"><img width="49%" src="assets/images.svg" alt="电商主图与详情页 · ecommerce-product-image-skill"></a>
+</p>
+
 | 项目 | 技术栈与架构 | 当前状态与工程摘要 |
 | --- | --- | --- |
 | [**k&#8209;graph&#8209;saas**](https://github.com/KrisWuli006/k-graph-saas)<br>[![k-graph-saas Stars](https://img.shields.io/github/stars/KrisWuli006/k-graph-saas?style=flat&label=Stars&color=fbbf24&labelColor=253448&cacheSeconds=300)](https://github.com/KrisWuli006/k-graph-saas/stargazers) [![k-graph-saas Forks](https://img.shields.io/github/forks/KrisWuli006/k-graph-saas?style=flat&label=Forks&color=2563a6&labelColor=253448&cacheSeconds=300)](https://github.com/KrisWuli006/k-graph-saas/forks) | `Python 3.12+` · `FastAPI` · `Vue 3` · `Neo4j` · `Milvus` · `PostgreSQL` · `Docker Compose`（Container / Cube 沙盒） | **主力维护（MIT）**：多租户知识图谱与多智能体 SaaS；覆盖 **1–8 跳**证据链与原文行号溯源、GraphRAG / LightRAG / Graphiti / Cognee 四范式图谱分析、全网订阅时间轴与 3D 情报大屏；已完成多租户并发压测（12 租户实测 **445.41 ops/s**、P95 **52.75 ms**、**0** 隔离泄漏）与播放期实时图刷新前端回归（全量 **1,079** 前端单测 + **71** 性能单测通过） |
